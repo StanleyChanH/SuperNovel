@@ -250,4 +250,4 @@ Contributions are welcome! Please see [CONTRIBUTING.md](./.github/CONTRIBUTING.m
 
 ## 📄 License
 
-This project is open source. Feel free to use and modify.
+This project is open source under the [MIT License](LICENSE). Feel free to use and modify.
